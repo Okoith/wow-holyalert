@@ -1,6 +1,6 @@
 # HolyAlert – Spezifikation v1.1
 
-Stand: 10.10.2026 · WoW Retail 12.1.0 (Interface `120100`)
+Stand: 10.10.2026 · WoW Retail 12.1.7 (Interface `120107`)
 
 ## 1. Ziel
 
@@ -125,7 +125,7 @@ Ringpuffer in `HolyAlertDebugLog`, max. 5000 Einträge, Secret Values nur als `"
 
 - Kein Frame auf dem Bildschirm
 - Bibliotheken per `.pkgmeta`: LibStub, CallbackHandler-1.0, AceDB-3.0, AceGUI-3.0, AceConfig-3.0, LibSharedMedia-3.0 (kein AceDBOptions)
-- TOC: `## Interface: 120100`, `## Version: @project-version@`, `## SavedVariables: HolyAlertDB, HolyAlertDebugLog`, `## IconTexture: Interface\AddOns\HolyAlert\media\icon.png`, CurseForge-ID als auskommentierte Zeile vorbereiten
+- TOC: `## Interface: 120107`, `## Version: @project-version@`, `## SavedVariables: HolyAlertDB, HolyAlertDebugLog`, `## IconTexture: Interface\AddOns\HolyAlert\media\icon.png`, CurseForge-ID als auskommentierte Zeile vorbereiten
 - `media/icon.png` aus `docs/holy-alert_logo.png`: transparente Ränder abschneiden, quadratisch, **64 × 64 px**, PNG mit Alpha
 - `sounds/` und `media/` ins Paket, `docs/`, `SPEC.md`, `CLAUDE.md` nicht
 
